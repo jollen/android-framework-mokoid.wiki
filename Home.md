@@ -3,3 +3,4 @@
 * How to start implementing a audio HAL with the ALSA library, [#4a3280baa8b05e862ac82e39c0b23f563daf71b3](https://github.com/jollen/android-framework-mokoid/commit/4a3280baa8b05e862ac82e39c0b23f563daf71b3)
 * How to Create a android native service and use binder to communicate with it?
 , https://stackoverflow.com/questions/14215462/how-to-create-a-android-native-service-and-use-binder-to-communicate-with-it
+* Android Service与Native Service, https://my.oschina.net/han21912/blog/145048

@@ -4,3 +4,4 @@
 * How to Create a android native service and use binder to communicate with it?
 , https://stackoverflow.com/questions/14215462/how-to-create-a-android-native-service-and-use-binder-to-communicate-with-it
 * Android Service与Native Service, https://my.oschina.net/han21912/blog/145048
+* https://www.ibm.com/developerworks/cn/java/j-lo-deadlock/index.html

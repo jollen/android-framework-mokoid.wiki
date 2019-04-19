@@ -6,3 +6,7 @@
 * Android Service与Native Service, https://my.oschina.net/han21912/blog/145048
 * https://www.ibm.com/developerworks/cn/java/j-lo-deadlock/index.html
 * https://www.ibm.com/developerworks/library/j-jni/index.html
+
+## Full Samples
+
+* Camera3, https://android.googlesource.com/platform/hardware/qcom/camera/+/jb-mr2.0-release/QCamera2/HAL3

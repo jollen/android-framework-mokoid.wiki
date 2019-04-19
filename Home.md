@@ -9,4 +9,4 @@
 
 ## Full Samples
 
-* Camera3, https://android.googlesource.com/platform/hardware/qcom/camera/+/master/msm8998/QCamera2/HAL3
+* Camera3, https://android.googlesource.com/platform/hardware/qcom/camera/+/master

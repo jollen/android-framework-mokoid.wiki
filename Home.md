@@ -10,3 +10,7 @@
 ## Full Samples
 
 * Camera3, https://android.googlesource.com/platform/hardware/qcom/camera/+/master
+
+##
+
+* ANR, https://developer.android.com/topic/performance/vitals/anr#java
